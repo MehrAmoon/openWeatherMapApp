@@ -1,0 +1,59 @@
+name: weather_app
+description: A beautiful weather application built with Flutter using clean architecture.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  bloc: ^9.0.1
+  flutter_bloc: ^9.1.1
+  
+  # Dependency Injection
+  get_it: ^8.2.0
+  injectable: ^2.5.2
+  
+  # Network
+  dio: ^5.3.2
+  retrofit: ^4.7.3
+  
+  # JSON Serialization
+  json_annotation: ^4.9.0
+  
+  # UI
+  cupertino_icons: ^1.0.2
+  pull_to_refresh: ^2.0.0
+  
+  # Utils
+  equatable: ^2.0.5
+  intl: ^0.20.2
+  dartz: ^0.10.1
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^6.0.0
+  
+  # Testing
+  mockito: ^5.4.4
+  bloc_test: ^10.0.0
+  
+  # Code Generation
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+  injectable_generator: ^2.6.2
+  retrofit_generator: ^10.0.6
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
